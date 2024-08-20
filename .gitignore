@@ -36,5 +36,4 @@ yarn-error.log*
 next-env.d.ts
 *.lock
 package-lock.json
-.vscode
-.vscode/settings.json
+config.bat
